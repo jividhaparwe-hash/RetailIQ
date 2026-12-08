@@ -24,6 +24,108 @@ init_db()
 
 
 # --------------------------------------------------
+# PREMIUM RETAILIQ BUTTON STYLING
+# --------------------------------------------------
+
+
+# --------------------------------------------------
+# RETAILIQ PREMIUM COLOURFUL UI
+# --------------------------------------------------
+
+
+st.markdown("""
+<style>
+
+/* --------------------------------
+   RETAILIQ GLOBAL DESIGN
+-------------------------------- */
+
+html, body, [class*="css"] {
+    font-family: "Inter", "Segoe UI", sans-serif !important;
+}
+
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        135deg,
+        #F0F4FF,
+        #FDF2FA,
+        #EAFBFA
+    ) !important;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Headings */
+h1 {
+    color: #14213D !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.7px;
+}
+
+h2, h3 {
+    color: #233653 !important;
+    font-weight: 700 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #14213D !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #16A6A1, #477DE0);
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    font-weight: 650 !important;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 12px rgba(22,166,161,0.18);
+}
+
+.stButton > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(71,125,224,0.25);
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input {
+    border-radius: 10px !important;
+}
+
+/* Select boxes */
+.stSelectbox [data-baseweb="select"] {
+    border-radius: 10px !important;
+}
+
+/* Download buttons */
+.stDownloadButton > button {
+    background: #8B7CF6 !important;
+    color: white !important;
+    border-radius: 10px !important;
+    border: none !important;
+}
+
+/* Smooth transitions */
+.stButton > button,
+.stDownloadButton > button,
+[data-testid="stMetric"] {
+    transition: all 0.25s ease-in-out;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+
+
+# --------------------------------------------------
 # 2. HELPER FUNCTIONS
 # --------------------------------------------------
 
