@@ -1,0 +1,31 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Database and backup files - DO NOT UPLOAD
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*_before_*.py
+*_backup.py
+*.bak
+
+# Secrets and environment variables
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
